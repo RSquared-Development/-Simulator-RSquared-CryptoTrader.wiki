@@ -1,4 +1,4 @@
-Welcome to the RSquared wiki!
+# Welcome to the RSquared wiki!
 
 This will be home to future content regarding installation and usage of our program
 
